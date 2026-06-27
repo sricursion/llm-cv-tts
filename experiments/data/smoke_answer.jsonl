@@ -1,0 +1,3 @@
+{"id": "smoke-thrash", "question": "What is 6 times 7?", "answer": "42", "dryrun_verdicts": "yes,no,no", "dryrun_answers": "7,42"}
+{"id": "smoke-accept-correct", "question": "What is 5 plus 2?", "answer": "7", "dryrun_verdicts": "yes,yes,no", "dryrun_answers": "7,7"}
+{"id": "smoke-false-accept", "question": "A trick question whose answer is 99.", "answer": "99", "dryrun_verdicts": "yes,yes,no", "dryrun_answers": "7,7"}
